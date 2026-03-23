@@ -3,7 +3,7 @@
 API REST para gerenciamento de pedidos desenvolvida em **Node.js +
 Express**, utilizando **MongoDB Atlas** para persistência de dados.
 
-Este projeto foi desenvolvido como parte de um **teste técnico**,
+Este projeto foi desenvolvido como parte de um **projeto**,
 implementando operações CRUD para pedidos e realizando o mapeamento dos
 dados recebidos pela API para o formato armazenado no banco de dados.
 
